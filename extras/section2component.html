@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: sans-serif;
+            background-color: rgb(53, 48, 48);
+        }
+        .sbox{
+            background-color: black;
+            color: aliceblue;
+            /* width: 300px;   */
+            width: fit-content;
+            border: 2px solid gray;
+            border-radius: 12px;
+            padding: 10px;
+
+            display: flex;
+            /* justify-content: space-between; */
+            align-items: center;
+            gap: 10px;
+        }
+        #stranger{
+            width: 70px;
+        }
+        #loader{
+            height: 70px; 
+        }
+        .sbox .text :nth-child(1){
+            font-size: 20px; 
+            font-weight: bolder;
+        }
+        .sbox .text :nth-child(2){
+            font-size: 17px;  
+            color: blue;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="sbox">
+        <img src="assets/images/stranger.png" alt="" id="stranger">
+        <div class="text">
+            <div>Stranger Things</div>
+            <div>Downloading...</div>
+        </div>
+        <img src="assets/images/download-icon.gif" alt="" id="loader">
+    </div>
+</body>
+</html>

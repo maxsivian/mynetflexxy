@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon">
+
+    <title>Netflix [Clone]</title>
+    <meta name="author" content="MAXSIVIAN">
+    <meta name="description" content="A Netflix clone web app for streaming movies and shows.">
+    <meta name="keywords" content="Netflix clone, streaming app, movies, TV shows, web app">
+    <!-- <meta name="theme-color" content="#800000"> -->
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Netflix [Clone]">
+    <meta property="og:description" content="Watch unlimited movies and TV shows with our Netflix clone.">
+    <meta property="og:image" content="https://maxsivian.github.io/mynetflexxy/assets/images/logo.jpg">
+    <meta property="og:url" content="https://maxsivian.github.io/mynetflexxy">
+    <meta property="og:site_name" content="Netflix Clone">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Netflix [Clone]">
+    <meta name="twitter:description" content="Watch unlimited movies and TV shows with our Netflix clone.">
+    <meta name="twitter:image" content="https://maxsivian.github.io/mynetflexxy/assets/images/logo.jpg">
+    <meta name="twitter:site" content="@maxsivian">
+ 
+    <link rel="canonical" href="https://maxsivian.github.io/mynetflexxy">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <img src="assets/images/logo.svg" alt="">
+            <div class="right">
+                <div class="select-container">
+                    <img src="assets/images/language.svg" alt="">
+                    <select id="select-box">
+                        <option id="english" lang="en" label="English" value="en-IN" selected=""></option>
+                        <option id="hindi" lang="hi" label="हिन्दी" value="hi-IN"></option>
+                    </select>
+                    <img src="assets/images/downpoint.svg" alt="">
+                </div>
+                <button class="btn btn-red-si">Sign In</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="box">
+        </div>
+        <div class="main-text">
+            <span>Enjoy big movies, hit series and more from ₹149.</span>
+            <span>Join today. Cancel anytime.</span>
+            <span>Ready to watch? Enter your email to create or restart your membership.</span>
+        </div>
+
+        <div class="mainInputContainer">
+            <div class="main-input">
+                <input type="email" class="input" placeholder="">
+                <label for="email">Email Address</label>
+                <button class="btn btn-red-main">Get Started
+                    <img src="assets/images/right-arrow.svg" alt="" width="16">
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+
+    <div class="separation"></div>
+
+
+    <section class="section1">
+        <div class="text">
+            <span>Enjoy on your TV</span>
+            <span>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</span>
+        </div>
+        <div class="tv1">
+            <img src="assets/images/tv1.png" alt="">
+            <video src="assets/videos/video1.m4v" autoplay muted loop></video>
+        </div>
+    </section>
+
+
+    <div class="separation"></div>
+
+
+    <section class="section1">
+        <div class="tv1">
+            <img src="assets/images/image1.jpg" alt="">
+
+            <div class="sbox">
+                <img src="assets/images/stranger.png" alt="" id="stranger">
+                <div class="stext">
+                    <div>Stranger Things</div>
+                    <div>Downloading...</div>
+                </div>
+                <img src="assets/images/download-icon.gif" alt="" id="loader">
+            </div>
+
+        </div>
+
+        <div class="text">
+            <span>Download your shows to watch offline</span>
+            <span>Save your favourites easily and always have something to watch.</span>
+        </div>
+    </section>
+
+
+    <div class="separation"></div>
+
+
+    <section class="section1">
+        <div class="text">
+            <span>Watch everywhere</span>
+            <span>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</span>
+        </div>
+        <div class="tv2">
+            <img src="assets/images/tv2.png" alt="">
+            <video src="assets/videos/video2.m4v" autoplay muted loop></video>
+        </div>
+    </section>
+
+
+    <div class="separation"></div>
+
+
+    <section class="section1">
+        <div class="tv1">
+            <img src="assets/images/children.png" alt="">
+        </div>
+        <div class="text">
+            <span>Create profiles for kids</span>
+            <span>Send children on adventures with their favourite characters in a space made just for them—free with
+                your membership.</span>
+        </div>
+    </section>
+
+
+    <div class="separation"></div>
+
+
+    <section class="faq">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faqbox" id="fq1">
+            <span>What is Netflix?</span>
+            <img src="assets/images/plus.svg" alt="" id="sq1">
+        </div>
+        <div class="answer" id="aq1" hidden>
+            <p>Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime,
+                documentaries and more – on thousands of internet-connected devices.</p>
+            <p>&nbsp;</p>
+            <p>You can watch as much as you want, whenever you want, without a single ad – all for one low monthly
+                price. There's always something new to discover, and new TV shows and movies are added every week!</p>
+        </div>
+
+        <div class="faqbox" id="fq2">
+            <span>How much does Netflix cost?</span>
+            <img src="assets/images/plus.svg" alt="" id="sq2">
+        </div>
+        <div class="answer" id="aq2" hidden>
+            <p>Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed
+                monthly fee. Plans range from ₹149 to ₹649 a month. No extra costs, no contracts.</p>
+        </div>
+
+        <div class="faqbox" id="fq3">
+            <span>Where can I watch?</span>
+            <img src="assets/images/plus.svg" alt="" id="sq3">
+        </div>
+        <div class="answer" id="aq3" hidden>
+            <p>Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web at netflix.com
+                from your personal computer or on any internet-connected device that offers the Netflix app, including
+                smart TVs, smartphones, tablets, streaming media players and game consoles.</p>
+            <p>&nbsp;</p>
+            <p>You can also download your favourite shows with the iOS or Android app. Use downloads to watch while
+                you're on the go and without an internet connection. Take Netflix with you anywhere.</p>
+        </div>
+
+        <div class="faqbox" id="fq4">
+            <span>How do I cancel?</span>
+            <img src="assets/images/plus.svg" alt="" id="sq4">
+        </div>
+        <div class="answer" id="aq4" hidden>
+            <p>Netflix is flexible. There are no annoying contracts and no commitments. You can easily cancel your
+                account online in two clicks. There are no cancellation fees – start or stop your account anytime.</p>
+        </div>
+
+        <div class="faqbox" id="fq5">
+            <span>What can i watch on Netflix?</span>
+            <img src="assets/images/plus.svg" alt="" id="sq5">
+        </div>
+        <div class="answer" id="aq5" hidden>
+            <p>Netflix has an extensive library of feature films, documentaries, TV shows, anime, award-winning Netflix
+                originals, and more. Watch as much as you want, anytime you want.</p>
+        </div>
+
+        <div class="faqbox" id="fq6">
+            <span>Is Netflix good for kids?</span>
+            <img src="assets/images/plus.svg" alt="" id="sq6">
+        </div>
+        <div class="answer" id="aq6" hidden>
+            <p>The Netflix Kids experience is included in your membership to give parents control while kids enjoy
+                family-friendly TV shows and films in their own space.
+            </p>
+            <p>&nbsp;</p>
+            <p>Kids profiles come with PIN-protected parental controls that let you restrict the maturity rating of
+                content kids can watch and block specific titles you don’t want kids to see.</p>
+        </div>
+
+    </section>
+
+
+    <div class="second-input">
+        <div class="main-text">
+            <span></span>
+            <span></span>
+            <span>Ready to watch? Enter your email to create or restart your membership.</span>
+        </div>
+        <div class="mainInputContainer">
+            <div class="main-input">
+                <input type="email" class="input" placeholder="">
+                <label for="email">Email Address</label>
+                <button class="btn btn-red-main">Get Started
+                    <img src="assets/images/right-arrow.svg" alt="" width="16">
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="separation"></div>
+
+
+    <footer>
+        <div class="end-question">
+            Questions? Call <a href="#">000-800-919-1694</a>
+        </div>
+        <div class="links">
+            <div class="links-item">
+                <a href="">FAQ</a>
+                <a href="">Investor relations</a>
+                <a href="">Privacy</a>
+                <a href="">Cookie Preferences</a>
+            </div>
+            <div class="links-item">
+                <a href="">Help Centre</a>
+                <a href="">Jobs</a>
+                <a href="">Speed Test</a>
+                <a href="">Corporate Information</a>
+            </div>
+            <div class="links-item">
+                <a href="">Account</a>
+                <a href="">Ways to Watch</a>
+                <a href="">Only on Netflix</a>
+                <a href="">Legal Notices</a>
+            </div>
+            <div class="links-item">
+                <a href="">Media Centre</a>
+                <a href="">Terms of Use</a>
+                <a href="">Contact Us</a>
+            </div>
+        </div>
+
+        <div class="select-container">
+            <img src="assets/images/language.svg" alt="">
+            <select id="select-box">
+                <option id="english" lang="en" label="English" value="en-IN" selected=""></option>
+                <option id="hindi" lang="hi" label="हिन्दी" value="hi-IN"></option>
+            </select>
+            <img src="assets/images/downpoint.svg" alt="">
+        </div>
+
+        <div class="end-text">
+            Netflix India
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
